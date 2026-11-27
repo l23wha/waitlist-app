@@ -44,13 +44,46 @@ probability, so the script cannot favour either headline. It exists to check
 that exposures and conversions flow correctly at a larger volume, not to
 decide a winner.
 
-## Results
+ ## Results
 
-[Fill in after the final data: exposures and sign-up rate per variant for REAL
-visitors only, the win probability if Flagsmith shows one, and a plain
-statement of how much the sample can support.]
+*Snapshot taken on [date, time] from the Flagsmith experiment page.*
+
+**Real visitors only** (my own test visits and simulated visitors excluded):
+
+| Variant | Exposures | Sign-ups | Sign-up rate |
+|---|---|---|---|
+| Control (feature headline) | [ ] | [ ] | [ ]% |
+| benefit_headline | [ ] | [ ] | [ ]% |
+
+- Flagsmith win probability: [value, or "not shown yet, the sample is too small"]
+- Observed difference: [Control / benefit_headline] had the higher sign-up rate
+  by [ ] percentage points.
+
+**What this does and does not show:** with only [N] real visitors per variant,
+one person signing up or not moves the rate by about [ ] points. This is an
+early trend, not a proven winner. [Choose one:]
+- The result goes against my hypothesis: the benefit headline did not beat the feature headline in this sample.
+- The result matches my hypothesis, but the sample is too small to be confident.
+- The two headlines performed about the same.
+
+**Simulated traffic (pipeline check only):** [Y] simulated visitors were sent
+with the same sign-up probability for both variants. Any difference in that
+traffic is random and was not used to pick a winner.
 
 ## What I learned
+
+1. **Setting up the experiment is quick; getting enough traffic is the hard
+   part.** The flag, metric and experiment took a few hours, but a few days
+   only brought [N] real visitors.
+2. **Sample size decides what you can claim.** [One sentence from your own
+   data: e.g. an early gap of X points shrank / grew as more visitors arrived.]
+3. **Stable visitor IDs matter.** Exposures and conversions are joined per
+   visitor, so a visitor must be identified before the flag is read. My own
+   test visits also had to be kept out of the real result.
+4. **Flags make rollout safe.** The winner can be rolled out to everyone from
+   the dashboard using the same flag, with no redeploy.
+5. **With more time I would** run the test longer, get a larger audience, and
+   test a second change (for example a shorter sign-up form).
 
 [2 to 3 honest points. Example: what surprised you, what the sample size
 allows you to claim, and what you would do with more traffic.]
