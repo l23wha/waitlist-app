@@ -3,7 +3,7 @@
 A waitlist landing page for a (fictional) AI study planner, built to run one
 real A/B test with **Flagsmith Experimentation**.
 
-**Live demo:** https://vercel.com/l23whas-projects/waitlist-app
+**Live demo:** https://waitlist-app-orcin.vercel.app/
 **Track:** 01 - Test Something Real
 
 ## Hypothesis
